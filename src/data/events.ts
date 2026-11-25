@@ -1,0 +1,311 @@
+export type EventCategory = 'in-person' | 'hoo-kuu' | 'master-class';
+
+export interface LiveEventItem {
+  id: string;
+  title: string;
+  subtitle?: string;
+  category: EventCategory;
+  dateLabel: string;
+  isoStartDate: string;
+  timeLabel: string;
+  format: 'In-Person & Online Via Zoom' | 'In-Person' | 'Online Via Zoom';
+  location: string;
+  description: string;
+  registerUrl: string;
+  registerLabel: string;
+  detailsHref: string;
+  featured?: boolean;
+  image?: string;
+}
+
+export const LIVE_EVENTS_HERO = {
+  heading: 'Live Events',
+  subtitle: 'Immerse Yourself in Empowering Gatherings.',
+  description:
+    "Join Dr. Patrick Scott's Live Events for Energy-Based Transformational Experiences. Connect with Like-Minded Souls, Deepen Your Spirituality, And Awaken Your True Potential.",
+  heroImage: '/assets/images/live-events-hero.jpg',
+  heroImageAlt: 'Dr. Patrick Scott speaking at a live Huna transformational gathering',
+  featuredImage: '/assets/images/live-events-featured.jpg',
+  featuredImageAlt: 'Students gathered in community at an Integral Life Systems live training',
+  stfuImage: '/assets/images/live-events-stfu.jpg',
+  youtubeId: 'DchkHZwPv3k',
+} as const;
+
+export const FEATURED_LIVE_EVENT: LiveEventItem = {
+  id: 'realm-travels-stfu-portland-jan-2027-bundle',
+  title: 'Realm Travels & STFU! 3-Day Weekend',
+  subtitle: '(Yes, it means exactly what you think)',
+  category: 'in-person',
+  dateLabel: 'January 29–31, 2027',
+  isoStartDate: '2027-01-29',
+  timeLabel: 'Fri 3:00 PM – 8:00 PM · Sat–Sun 10:00 AM – 4:00 PM (PST)',
+  format: 'In-Person & Online Via Zoom',
+  location: 'Portland, Oregon & Online via Zoom',
+  description:
+    'This arose out of a request from eager students on how to better tap into their intuition. Starting with Friday night Realm Travels and continuing through the two-day STFU! workshop, we explore why growing energetically, spiritually, and mentally stems from one thing: Learning to STFU! Save $150 when bundled together.',
+  registerUrl: 'https://store.drpatrickscott.com/product-details/product/6af3bcad1a94c38cb9960979',
+  registerLabel: 'Register for Full Weekend ($150 Off)',
+  detailsHref: '/stfu',
+  featured: true,
+  image: '/assets/images/live-events-featured.jpg',
+};
+
+const HOOKUU_DESC =
+  "Ho'o Ku'u clears your biggest core wounds, negative emotions, past traumas, and any kind of energetic blocks in the mind, body and spirit holding you back. Clear out the biggest negative emotions and limiting beliefs holding you back in this one-hour guided clearing session!";
+
+const MASTERCLASS_DESC =
+  "At a recent Huna Level 4 (Advanced Practitioner) Training, I conducted a series of workshops for that group utilizing advanced tools for healing, intuitive awareness and enhancing one's ability to manifest fully. With an overwhelming response to follow up to those sessions, I will be hosting an ongoing monthly series of Master Classes to continue that learning.";
+
+const HOOKUU_REGISTER = 'https://store.drpatrickscott.com/product-details/product/6941c5bb620b5c5e606ca002';
+const MASTERCLASS_REGISTER =
+  'https://store.drpatrickscott.com/product-details/product/694c047858f370363c449783/?variant=694c047858f3705b20449788';
+
+export const LIVE_EVENTS_SCHEDULE: LiveEventItem[] = [
+  {
+    id: 'stfu-japan-nov-2026',
+    title: 'STFU! Live in Japan',
+    subtitle: '(Yes, it means exactly what you think)',
+    category: 'in-person',
+    dateLabel: 'November 23–25, 2026',
+    isoStartDate: '2026-11-23',
+    timeLabel: '3-Day In-Person Immersion',
+    format: 'In-Person',
+    location: 'In Person, Japan',
+    description:
+      'This arose out of a request from eager students on how to better tap into their intuition, release baggage and emotions impeding their growth. We explore why growing energetically, spiritually and mentally stems from one thing: Learning to STFU!',
+    registerUrl: '/contact',
+    registerLabel: 'Contact Us for Details',
+    detailsHref: '/stfu',
+    image: '/assets/images/live-events-stfu.jpg',
+  },
+  {
+    id: 'hookuu-dec-2026',
+    title: "Ho'o Ku'u Live (Online)",
+    category: 'hoo-kuu',
+    dateLabel: 'December 10, 2026',
+    isoStartDate: '2026-12-10',
+    timeLabel: 'Thursday · 5:30 PM – 6:30 PM (PST)',
+    format: 'Online Via Zoom',
+    location: 'Online via Zoom (Private & Confidential)',
+    description: HOOKUU_DESC,
+    registerUrl: HOOKUU_REGISTER,
+    registerLabel: 'Register Here',
+    detailsHref: '/hoo-kuu',
+  },
+  {
+    id: 'masterclass-dec-2026',
+    title: 'Integral Life Master Class',
+    category: 'master-class',
+    dateLabel: 'December 23, 2026',
+    isoStartDate: '2026-12-23',
+    timeLabel: 'Wednesday · 5:00 PM – 7:00 PM (PST)',
+    format: 'Online Via Zoom',
+    location: 'Online via Zoom',
+    description: MASTERCLASS_DESC,
+    registerUrl: MASTERCLASS_REGISTER,
+    registerLabel: 'Register Here',
+    detailsHref: '/integral-life-master-class',
+  },
+  {
+    id: 'hookuu-jan-2027',
+    title: "Ho'o Ku'u Live (Online)",
+    category: 'hoo-kuu',
+    dateLabel: 'January 7, 2027',
+    isoStartDate: '2027-01-07',
+    timeLabel: 'Thursday · 5:30 PM – 6:30 PM (PST)',
+    format: 'Online Via Zoom',
+    location: 'Online via Zoom (Private & Confidential)',
+    description: HOOKUU_DESC,
+    registerUrl: HOOKUU_REGISTER,
+    registerLabel: 'Register Here',
+    detailsHref: '/hoo-kuu',
+  },
+  {
+    id: 'masterclass-jan-2027',
+    title: 'Integral Life Master Class',
+    category: 'master-class',
+    dateLabel: 'January 20, 2027',
+    isoStartDate: '2027-01-20',
+    timeLabel: 'Wednesday · 5:00 PM – 7:00 PM (PST)',
+    format: 'Online Via Zoom',
+    location: 'Online via Zoom',
+    description: MASTERCLASS_DESC,
+    registerUrl: MASTERCLASS_REGISTER,
+    registerLabel: 'Register Here',
+    detailsHref: '/integral-life-master-class',
+  },
+  {
+    id: 'realm-travels-portland-jan-2027',
+    title: 'Realm Travels',
+    category: 'in-person',
+    dateLabel: 'January 29, 2027',
+    isoStartDate: '2027-01-29',
+    timeLabel: 'Friday · 3:00 PM – 8:00 PM (PST)',
+    format: 'In-Person & Online Via Zoom',
+    location: 'Portland, Oregon & Online via Zoom',
+    description:
+      'An intimate, unstructured evening in which I tap in and see what comes up energetically for release, or for readings. Please come with questions for deceased relatives, Guides, and your own Higher Self.',
+    registerUrl:
+      'https://store.drpatrickscott.com/product-details/product/6a8936d832d4e69ff9d8920b/?variant=6a8936d832d4e69ff9d8921d',
+    registerLabel: 'Register for Realm Travels',
+    detailsHref: '/stfu',
+    image: '/assets/images/stfu-realm-travel-0036.jpg',
+  },
+  {
+    id: 'stfu-portland-jan-2027',
+    title: 'STFU! 2-Day Workshop',
+    subtitle: '(Yes, it means exactly what you think)',
+    category: 'in-person',
+    dateLabel: 'January 30–31, 2027',
+    isoStartDate: '2027-01-30',
+    timeLabel: 'Saturday – Sunday · 10:00 AM – 4:00 PM (PST)',
+    format: 'In-Person & Online Via Zoom',
+    location: 'Portland, Oregon & Online via Zoom',
+    description:
+      'This arose out of a request from eager students on how to better tap into their intuition. This is a continuation of the “Realm Travels” evening from Friday night. We explore why growing energetically, spiritually and mentally stems from one thing: Learning to STFU!',
+    registerUrl: 'https://store.drpatrickscott.com/product-details/product/6a89359a32d4e69ff9d87982',
+    registerLabel: 'Register for 2-Day STFU!',
+    detailsHref: '/stfu',
+    image: '/assets/images/stfu-workshop-0272.jpg',
+  },
+  {
+    id: 'hookuu-feb-2027',
+    title: "Ho'o Ku'u Live (Online)",
+    category: 'hoo-kuu',
+    dateLabel: 'February 4, 2027',
+    isoStartDate: '2027-02-04',
+    timeLabel: 'Thursday · 5:30 PM – 6:30 PM (PST)',
+    format: 'Online Via Zoom',
+    location: 'Online via Zoom (Private & Confidential)',
+    description: HOOKUU_DESC,
+    registerUrl: HOOKUU_REGISTER,
+    registerLabel: 'Register Here',
+    detailsHref: '/hoo-kuu',
+  },
+  {
+    id: 'masterclass-feb-2027',
+    title: 'Integral Life Master Class',
+    category: 'master-class',
+    dateLabel: 'February 17, 2027',
+    isoStartDate: '2027-02-17',
+    timeLabel: 'Wednesday · 5:00 PM – 7:00 PM (PST)',
+    format: 'Online Via Zoom',
+    location: 'Online via Zoom',
+    description: MASTERCLASS_DESC,
+    registerUrl: MASTERCLASS_REGISTER,
+    registerLabel: 'Register Here',
+    detailsHref: '/integral-life-master-class',
+  },
+  {
+    id: 'hookuu-mar-2027',
+    title: "Ho'o Ku'u Live (Online)",
+    category: 'hoo-kuu',
+    dateLabel: 'March 4, 2027',
+    isoStartDate: '2027-03-04',
+    timeLabel: 'Thursday · 5:30 PM – 6:30 PM (PST)',
+    format: 'Online Via Zoom',
+    location: 'Online via Zoom (Private & Confidential)',
+    description: HOOKUU_DESC,
+    registerUrl: HOOKUU_REGISTER,
+    registerLabel: 'Register Here',
+    detailsHref: '/hoo-kuu',
+  },
+  {
+    id: 'masterclass-mar-2027',
+    title: 'Integral Life Master Class',
+    category: 'master-class',
+    dateLabel: 'March 10, 2027',
+    isoStartDate: '2027-03-10',
+    timeLabel: 'Wednesday · 5:00 PM – 7:00 PM (PST)',
+    format: 'Online Via Zoom',
+    location: 'Online via Zoom',
+    description: MASTERCLASS_DESC,
+    registerUrl: MASTERCLASS_REGISTER,
+    registerLabel: 'Register Here',
+    detailsHref: '/integral-life-master-class',
+  },
+  {
+    id: 'hookuu-apr-2027',
+    title: "Ho'o Ku'u Live (Online)",
+    category: 'hoo-kuu',
+    dateLabel: 'April 15, 2027',
+    isoStartDate: '2027-04-15',
+    timeLabel: 'Thursday · 5:30 PM – 6:30 PM (PST)',
+    format: 'Online Via Zoom',
+    location: 'Online via Zoom (Private & Confidential)',
+    description: HOOKUU_DESC,
+    registerUrl: HOOKUU_REGISTER,
+    registerLabel: 'Register Here',
+    detailsHref: '/hoo-kuu',
+  },
+  {
+    id: 'masterclass-apr-2027',
+    title: 'Integral Life Master Class',
+    category: 'master-class',
+    dateLabel: 'April 21, 2027',
+    isoStartDate: '2027-04-21',
+    timeLabel: 'Wednesday · 5:00 PM – 7:00 PM (PST)',
+    format: 'Online Via Zoom',
+    location: 'Online via Zoom',
+    description: MASTERCLASS_DESC,
+    registerUrl: MASTERCLASS_REGISTER,
+    registerLabel: 'Register Here',
+    detailsHref: '/integral-life-master-class',
+  },
+  {
+    id: 'hookuu-may-2027',
+    title: "Ho'o Ku'u Live (Online)",
+    category: 'hoo-kuu',
+    dateLabel: 'May 6, 2027',
+    isoStartDate: '2027-05-06',
+    timeLabel: 'Thursday · 5:30 PM – 6:30 PM (PST)',
+    format: 'Online Via Zoom',
+    location: 'Online via Zoom (Private & Confidential)',
+    description: HOOKUU_DESC,
+    registerUrl: HOOKUU_REGISTER,
+    registerLabel: 'Register Here',
+    detailsHref: '/hoo-kuu',
+  },
+  {
+    id: 'masterclass-may-2027',
+    title: 'Integral Life Master Class',
+    category: 'master-class',
+    dateLabel: 'May 19, 2027',
+    isoStartDate: '2027-05-19',
+    timeLabel: 'Wednesday · 5:00 PM – 7:00 PM (PST)',
+    format: 'Online Via Zoom',
+    location: 'Online via Zoom',
+    description: MASTERCLASS_DESC,
+    registerUrl: MASTERCLASS_REGISTER,
+    registerLabel: 'Register Here',
+    detailsHref: '/integral-life-master-class',
+  },
+  {
+    id: 'hookuu-jun-2027',
+    title: "Ho'o Ku'u Live (Online)",
+    category: 'hoo-kuu',
+    dateLabel: 'June 10, 2027',
+    isoStartDate: '2027-06-10',
+    timeLabel: 'Thursday · 5:30 PM – 6:30 PM (PST)',
+    format: 'Online Via Zoom',
+    location: 'Online via Zoom (Private & Confidential)',
+    description: HOOKUU_DESC,
+    registerUrl: HOOKUU_REGISTER,
+    registerLabel: 'Register Here',
+    detailsHref: '/hoo-kuu',
+  },
+  {
+    id: 'masterclass-jun-2027',
+    title: 'Integral Life Master Class',
+    category: 'master-class',
+    dateLabel: 'June 23, 2027',
+    isoStartDate: '2027-06-23',
+    timeLabel: 'Wednesday · 5:00 PM – 7:00 PM (PST)',
+    format: 'Online Via Zoom',
+    location: 'Online via Zoom',
+    description: MASTERCLASS_DESC,
+    registerUrl: MASTERCLASS_REGISTER,
+    registerLabel: 'Register Here',
+    detailsHref: '/integral-life-master-class',
+  },
+];
