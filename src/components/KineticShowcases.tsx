@@ -407,7 +407,7 @@ export function StickyChapterDeck({
       style={{ minHeight: `${Math.max(260, items.length * 105)}vh` }}
       className={`relative border-t border-white/10 bg-[#140424] text-white ${className}`}
     >
-      <div className="sticky top-0 flex h-[100dvh] flex-col justify-center overflow-hidden px-6 pt-20 pb-8 sm:px-8 lg:px-12">
+      <div className="sticky top-0 flex h-[100dvh] flex-col justify-center overflow-hidden px-6 pt-28 pb-8 sm:px-8 lg:px-12">
         <div className="mx-auto grid w-full max-w-7xl grid-cols-12 items-start gap-10">
           {/* Left Sticky Rail Header + Clickable Chapter Tabs */}
           <div className="col-span-4 flex flex-col justify-between pt-2">

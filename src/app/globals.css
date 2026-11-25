@@ -326,7 +326,8 @@ html.lenis.lenis-smooth {
 }
 
 .mana-panel.is-active a,
-.mana-panel.is-active button {
+.mana-panel.is-active button,
+.mana-panel.is-active [data-mana-interactive] {
   pointer-events: auto;
 }
 

@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPolicyPage() {
   return (
-    <div className="bg-[#F8F7FA] pt-28 pb-24 text-[#18052B] md:pt-36 sm:pb-32">
+    <div className="bg-[#F8F7FA] pt-32 pb-24 text-[#18052B] sm:pt-40 sm:pb-32">
       <div className="mx-auto max-w-7xl px-6 sm:px-8 lg:px-12">
         {/* Editorial Document Header */}
         <header className="border-b border-[#18052B]/12 pb-10 sm:pb-14">

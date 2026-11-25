@@ -1,7 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import { Mail, MapPin, Phone } from "lucide-react";
-import CircularText from "@/components/reactbits/CircularText";
+import { BrandSeal } from "@/components/BrandSeal";
 import Magnet from "@/components/reactbits/Magnet";
 
 export interface FooterSocialLinks {
@@ -52,37 +52,19 @@ export function Footer({ socials }: FooterProps = {}) {
           {/* Brand & Bio Column */}
           <div className="lg:col-span-4">
             <div className="flex items-center gap-5">
-              <CircularText
-                text="INTEGRAL LIFE SYSTEMS · ANCIENT HAWAIIAN HUNA · "
-                spinDuration={28}
-                onHover="slowDown"
-                size={124}
-                fontSize={7.8}
-                fontWeight={600}
-                color="#FFBC7D"
-                ring
-                ringColor="rgba(255, 188, 125, 0.28)"
+              <BrandSeal
+                variant="footer"
+                href="/"
                 draggable
-                className="mx-0 shrink-0"
-              >
-                <Link
-                  href="/"
-                  aria-label="Dr. Patrick Scott — Integral Life Systems Home"
-                  className="flex h-16 w-16 items-center justify-center overflow-hidden rounded-full border border-[#FFBC7D]/40 bg-[#220C32] p-1 transition-transform duration-300 hover:scale-105"
-                >
-                  <img
-                    src="/assets/brand/ILS-FINAL-LOGO-CIRCLE.png"
-                    alt="Integral Life Systems emblem"
-                    className="h-full w-full object-contain"
-                  />
-                </Link>
-              </CircularText>
+                backdrop={false}
+                glow
+              />
 
               <Link href="/" className="group block">
-                <span className="block font-display text-base tracking-[0.05em] text-white transition-colors group-hover:text-[#FFBC7D]">
+                <span className="block font-display text-xl tracking-[0.04em] text-white transition-colors group-hover:text-[#FFBC7D] sm:text-2xl">
                   Dr. Patrick Scott
                 </span>
-                <span className="mt-0.5 block text-xs tracking-[0.04em] text-[#B5A6CA]">
+                <span className="mt-1 block text-xs font-medium uppercase tracking-[0.18em] text-[#FFBC7D]/85">
                   Integral Life Systems
                 </span>
               </Link>

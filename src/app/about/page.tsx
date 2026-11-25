@@ -23,7 +23,7 @@ import { NewsletterSection } from "@/components/NewsletterSection";
 import { LineageExplorer } from "@/components/stories/LineageExplorer";
 import { CredentialsLedger } from "@/components/stories/CredentialsLedger";
 import { AboutOrbitalJourney } from "@/components/stories/AboutOrbitalJourney";
-import CircularText from "@/components/reactbits/CircularText";
+import { BrandSeal } from "@/components/BrandSeal";
 import Magnet from "@/components/reactbits/Magnet";
 import CountUp from "@/components/reactbits/CountUp";
 import BlurText from "@/components/reactbits/BlurText";
@@ -144,28 +144,13 @@ export default function AboutPage() {
                 </TiltSurface>
 
                 {/* Rotating Hawaiian-Gold Heritage Medallion Seal */}
-                <div className="absolute -top-7 -left-7 z-20 hidden rounded-full border border-[#FFBC7D]/30 bg-[#18052B]/95 p-1.5 sm:block">
-                  <CircularText
-                    text="28TH GENERATION HUNA · INTEGRAL LIFE SYSTEMS · "
-                    spinDuration={26}
-                    onHover="slowDown"
-                    size={112}
-                    fontSize={7.2}
-                    fontWeight={600}
-                    color="#FFBC7D"
-                    ring
-                    ringColor="rgba(255, 188, 125, 0.26)"
+                <div className="absolute -top-8 -left-8 z-20 hidden rounded-full border border-[#FFBC7D]/30 bg-[#18052B]/95 p-1.5 sm:block">
+                  <BrandSeal
+                    variant="medallion"
                     draggable
-                    className="mx-0"
-                  >
-                    <span className="flex h-12 w-12 items-center justify-center overflow-hidden rounded-full border border-[#FFBC7D]/40 bg-[#220C32] p-1">
-                      <img
-                        src="/assets/brand/ILS-FINAL-LOGO-CIRCLE.png"
-                        alt="Integral Life Systems emblem"
-                        className="h-full w-full object-contain"
-                      />
-                    </span>
-                  </CircularText>
+                    backdrop={false}
+                    glow
+                  />
                 </div>
               </div>
             </RevealBlock>

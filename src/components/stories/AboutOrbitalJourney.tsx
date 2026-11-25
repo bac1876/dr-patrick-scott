@@ -4,6 +4,7 @@ import { useCallback, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight, Pause, Play } from "lucide-react";
 import OrbitImages, { type OrbitImage } from "@/components/reactbits/OrbitImages";
 import { RevealBlock, SplitWordReveal } from "@/components/MotionPrimitives";
+import { BrandSeal } from "@/components/BrandSeal";
 
 interface JourneyMoment {
   src: string;
@@ -86,13 +87,14 @@ const ORBIT_IMAGES: OrbitImage[] = JOURNEY_MOMENTS.map((moment) => ({
 }));
 
 const CENTER_EMBLEM = (
-  <div className="flex h-20 w-20 items-center justify-center rounded-full border border-[#FFBC7D]/45 bg-[#18052B] p-2.5 sm:h-28 sm:w-28 sm:p-3.5 lg:h-36 lg:w-36 lg:p-4">
-    <img
-      src="/assets/brand/ILS-FINAL-LOGO-CIRCLE.png"
-      alt="Integral Life Systems circular emblem"
-      className="h-full w-full object-contain"
-    />
-  </div>
+  <>
+    <span className="sm:hidden">
+      <BrandSeal variant="orbit-mobile" backdrop glow />
+    </span>
+    <span className="hidden sm:inline-flex">
+      <BrandSeal variant="orbit" backdrop glow />
+    </span>
+  </>
 );
 
 export function AboutOrbitalJourney() {

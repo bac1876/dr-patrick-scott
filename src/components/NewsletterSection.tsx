@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import { ArrowRight, CheckCircle2, ExternalLink } from "lucide-react";
 import { RevealBlock, SplitWordReveal } from "./MotionPrimitives";
 import { OrbitRings } from "./OrbitRings";
+import { BrandSeal } from "@/components/BrandSeal";
 
 export interface NewsletterSectionProps {
   /** Local or remote community photo path (falls back gracefully to geometric ILS artwork) */
@@ -93,10 +94,12 @@ export function NewsletterSection({
                     opacity={0.45}
                     className="absolute inset-0 m-auto"
                   />
-                  <img
-                    src="/assets/brand/ILS-FINAL-LOGO-CIRCLE.png"
-                    alt="Integral Life Systems"
-                    className="relative z-10 h-28 w-28 object-contain"
+                  <BrandSeal
+                    variant="feature"
+                    draggable
+                    backdrop={false}
+                    glow
+                    className="relative z-10"
                   />
                   <p className="relative z-10 mt-6 font-serif text-2xl italic text-[#D8CEE6]">
                     Ho&apos;oponopono

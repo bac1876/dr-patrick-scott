@@ -4,10 +4,11 @@ import React, { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import * as THREE from "three";
 import { ArrowUpRight, Pause, Play, X } from "lucide-react";
-import { HERO_CONTENT, SITE_INFO, VALUES } from "@/data/site";
+import { HERO_CONTENT, VALUES } from "@/data/site";
 import { FEATURED_VIDEOS } from "@/data/media";
 import Magnet from "@/components/reactbits/Magnet";
 import StarBorder from "@/components/reactbits/StarBorder";
+import { BrandSeal } from "@/components/BrandSeal";
 
 /* =====================================================================
    Math & Shader Constants
@@ -1303,7 +1304,7 @@ export function ManaSilkCinema() {
       if (isStoryOpenRef.current) return;
       if (
         e.target instanceof Element &&
-        e.target.closest("button, a, [role='dialog']")
+        e.target.closest("button, a, [role='dialog'], [data-mana-interactive]")
       ) {
         return;
       }
@@ -1703,14 +1704,25 @@ export function ManaSilkCinema() {
             <div className="mx-auto grid w-full max-w-7xl grid-cols-1 items-end gap-6 px-6 pb-20 sm:px-8 sm:pb-24 md:pb-20 lg:grid-cols-[minmax(0,1fr)_minmax(0,420px)] lg:gap-12 lg:px-12">
               <div className="min-w-0">
                 <div
-                  className="mana-fx mb-4 flex h-14 w-14 items-center justify-center rounded-full border border-[#FFBC7D]/40 bg-[#140424]/70 p-1.5 sm:mb-5 sm:h-16 sm:w-16"
+                  className="mana-fx mb-5 flex items-center gap-4 sm:mb-6 sm:gap-5"
                   style={{ "--d": "0ms" } as React.CSSProperties}
                 >
-                  <img
-                    src={SITE_INFO.brandAssets.logoCircle}
-                    alt="Integral Life Systems circular emblem"
-                    className="h-full w-full object-contain"
-                  />
+                  <div data-mana-interactive className="shrink-0">
+                    <span className="sm:hidden">
+                      <BrandSeal variant="hero-mobile" draggable backdrop glow />
+                    </span>
+                    <span className="hidden sm:inline-flex">
+                      <BrandSeal variant="hero" draggable backdrop glow />
+                    </span>
+                  </div>
+                  <div className="min-w-0">
+                    <p className="font-display text-lg font-normal tracking-[0.04em] text-white sm:text-2xl lg:text-[26px]">
+                      Dr. Patrick Scott
+                    </p>
+                    <p className="mt-1 text-xs font-medium uppercase tracking-[0.18em] text-[#FFBC7D]/90 sm:text-[13px]">
+                      PhD · LCSW · Kumu of Ancient Hawaiian Huna
+                    </p>
+                  </div>
                 </div>
 
                 <SplitBlurHeading
